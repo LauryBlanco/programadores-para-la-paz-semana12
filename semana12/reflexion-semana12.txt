@@ -1,0 +1,12 @@
+Reflexión.
+A lo largo de este curso, he comprendido que la tecnología no es un fin en sí misma, sino 
+un medio para el cambio social. Aprender a levantar servidores, diseñar bases de datos y 
+programar APIs dota a los ciudadanos de herramientas de autogestión potentes. La plataforma 
+'Petición en 3 Clics' me ha enseñado a unificar el desarrollo lógico con soluciones reales de 
+veeduría y participación. Descubrí que la simplicidad en la interfaz es crucial para incluir a 
+todas las personas del barrio, sin importar su nivel digital. Asimismo, la automatización y los 
+flujos con Telegram agilizan la coordinación interna, manteniendo viva la comunicación colectiva.
+Sin embargo, el aprendizaje más valioso ha sido asumir el compromiso ético de blindar y respetar 
+la privacidad de la comunidad. Minimizar los datos sensibles y estructurar la información de forma 
+segura evita riesgos físicos y digitales para los participantes. Ahora entiendo que una plataforma 
+útil debe ser tan estable y transparente en su código como segura y responsable con sus usuarios.

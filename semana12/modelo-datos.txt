@@ -1,0 +1,25 @@
+MODELO DE DATOS - PETICIÓN EN 3 CLICS
+
+Entidad 1: Causa
+Campos principales:
+- id (Entero, Clave Primaria, Autoincremental): Identificador único de la petición formal.
+- titulo (Texto, Obligatorio): Título descriptivo que resume el reclamo o iniciativa ciudadana.
+- descripcion (Texto, Obligatorio): Justificación detallada y fundamentos de la petición.
+- fecha (Fecha/Hora, Por defecto: Actual): Marca de tiempo que registra la creación del elemento.
+
+Propósito:
+Registrar y almacenar la información de cabecera de las causas vecinales propuestas para que puedan 
+ser listadas en la interfaz pública y recibir la interacción del colectivo.
+
+
+Entidad 2: Apoyo
+Campos principales:
+- id (Entero, Clave Primaria, Autoincremental): Identificador único del registro de apoyo individual.
+- causa_id (Entero, Clave Foránea, Vinculado a Causa.id): Relaciona el apoyo con la causa correspondiente.
+- nombre (Texto, Opcional/Ficticio): Nombre o alias con el que el ciudadano se registra (para proteger la 
+privacidad se puede manejar anónimo).
+- fecha (Fecha/Hora, Por defecto: Actual): Fecha y hora exacta en que se registró el clic de apoyo.
+
+Propósito:
+Llevar un recuento fidedigno y auditable de los respaldos digitales acumulados por cada causa, sirviendo 
+de base cuantitativa para la generación del documento final PDF.

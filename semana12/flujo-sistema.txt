@@ -1,0 +1,25 @@
+FLUJO DEL SISTEMA "PETICIÓN EN 3 CLICS"
+
+El sistema funciona mediante una secuencia lógica y simplificada diseñada para optimizar 
+la participación sin fricciones técnicas:
+
+Paso 1 - Creación de la causa: 
+Un ciudadano o líder comunitario ingresa a la plataforma web y registra una causa o necesidad 
+local completando un formulario con título y descripción.
+
+Paso 2 - Persistencia en base de datos:
+La aplicación procesa la solicitud mediante una ruta POST y guarda los datos de la causa de 
+forma segura en la base de datos relacional.
+
+Paso 3 - Recolección de apoyos ciudadanos (Clic de respaldo):
+Otros miembros de la comunidad ingresan al panel público, leen la causa y hacen clic en el 
+botón "Apoyar Causa", registrando un voto de respaldo no sensible.
+
+Paso 4 - Conteo y consolidación:
+El backend realiza de forma automática la sumatoria de todos los apoyos vinculados a la causa 
+mediante el identificador único (causa_id).
+
+Paso 5 - Generación del documento de petición (PDF):
+Una vez alcanzado un umbral de apoyos o por solicitud del creador, el sistema compila la información 
+de la causa y el número total de respaldos en una plantilla formal y genera un archivo PDF listo para 
+descargar y presentar ante las autoridades pertinentes.

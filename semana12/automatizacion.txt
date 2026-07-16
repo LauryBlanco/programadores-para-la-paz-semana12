@@ -1,0 +1,18 @@
+DISEÑO DE AUTOMATIZACIÓN DE NOTIFICACIONES (n8n + TELEGRAM)
+
+1. Evento disparador (Trigger):
+- El flujo se activa inmediatamente cuando una causa acumula un número determinado de apoyos 
+ciudadanos en la base de datos o bien en el instante en que se registra una nueva causa.
+
+2. Mensaje enviado a Telegram:
+- El bot integrado enviará un mensaje estructurado y formal al grupo de coordinación comunitaria:
+"ACCIÓN CIUDADANA: Se ha registrado una nueva causa titulada '[TITULO_CAUSA]'. Visita la 
+plataforma para conocer los detalles y sumar tu apoyo digital. ¡La organización local la construimos 
+entre todos!"
+
+3. Información restringida por seguridad y privacidad:
+Bajo los principios de minimización de datos y seguridad digital, no se debe transmitir por Telegram:
+- Números de identificación, cédulas o códigos fiscales de los firmantes.
+- Direcciones domiciliares exactas o ubicaciones privadas.
+- Datos de contacto personales como números telefónicos o correos electrónicos.
+- Contraseñas de usuarios o claves de cifrado del servidor web.
